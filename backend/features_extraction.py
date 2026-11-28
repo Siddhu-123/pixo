@@ -22,7 +22,7 @@ def process_data():
     data = request.json
     request_data = data['imagepath']
 
-    GOOGLE_API_KEY="REDACTED_GOOGLE_API_KEY"
+    GOOGLE_API_KEY = __import__("os").environ["GOOGLE_API_KEY"]
 
     genai.configure(api_key=GOOGLE_API_KEY)
 
